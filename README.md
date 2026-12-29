@@ -24,13 +24,13 @@ This project demonstrates fundamental cryptographic security practices using Pyt
 
 ## Project Structure
 
-```text
 RabTech_Task4_Cryptography/
 │
 ├── AES-GCM/
 │   └── aes_gcm.py
 │
 ├── RSA/
+│   ├── keys/                 # Generated locally; excluded from Git
 │   └── rsa_signature.py
 │
 ├── Password-Hashing/
@@ -43,10 +43,14 @@ RabTech_Task4_Cryptography/
 │   └── SECURITY.md
 │
 ├── Evidence/
+│   └── TEST_RESULTS.md
+│
+├── tests/
+│   └── test_crypto.py
 │
 ├── requirements.txt
+├── README.md
 └── .gitignore
-```
 
 Cryptographic keys are generated locally and intentionally excluded from version control.
 
