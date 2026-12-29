@@ -1,0 +1,31 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated cryptographic key directories
+RSA/keys/
+**/keys/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# Test-generated outputs
+test_output/
+encrypted_data.json
+tampered_data.json
